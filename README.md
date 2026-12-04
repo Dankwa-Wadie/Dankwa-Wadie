@@ -4,6 +4,30 @@ I build across the stack — mobile apps, games, simulation, computer vision and
 
 **Languages & tools:** Python · Kotlin · Dart/Flutter · Swift · Rust · TypeScript/JavaScript · Go · C/C++ · Luau (Roblox) · Blender
 
+## 🛰️ Last Signal — NASA Space Apps Challenge 2026
+
+<p align="center">
+  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/last-signal-space-apps-2026/main/game/videos/moon-artifact-scan.gif" width="32%" alt="Scanning an artifact on the Moon"></a>
+  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/last-signal-space-apps-2026/main/game/videos/mars-transit.gif" width="32%" alt="Transit to Mars"></a>
+  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/last-signal-space-apps-2026/main/game/videos/mars-opportunity.gif" width="32%" alt="Finding Opportunity on Mars"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🥉_3rd_Place-Accra-cd7f32?style=for-the-badge">
+  <img src="https://img.shields.io/badge/🌍_Global_Judging-In_Progress-0b3d91?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Roblox-Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white">
+</p>
+
+<p align="center"><b>An interactive field guide to the spacecraft humanity left behind.</b><br>Explore the Moon, Mars and 433 Eros across 13 destinations, scan 20 real mission artifacts, and learn what they taught us. Built with team <b>Astrolog</b>.</p>
+
+<p align="center">
+  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://img.shields.io/github/stars/Dankwa-Wadie/last-signal-space-apps-2026?style=for-the-badge&label=Star%20it&logo=github&color=yellow"></a>
+  <a href="https://dankwa-wadie.github.io/last-signal-space-apps-2026/"><img src="https://img.shields.io/badge/🎮_Play_in_browser-No_signup-2ea44f?style=for-the-badge"></a>
+  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026#official-trailer--gameplay-videos"><img src="https://img.shields.io/badge/▶_Watch_the_trailer-black?style=for-the-badge"></a>
+</p>
+
+<p align="center"><i>We placed 3rd in Accra and we're now up for global judging — a ⭐ helps us get seen!</i></p>
+
 ## 🔭 Featured projects
 
 _Click a project to expand it._
@@ -26,16 +50,6 @@ Video → editable 3D human animation on Apple Silicon & Linux, with Blender exp
 [![stars](https://img.shields.io/github/stars/Dankwa-Wadie/RGBMoCap-macOS-Linux?style=flat)](https://github.com/Dankwa-Wadie/RGBMoCap-macOS-Linux) [![language](https://img.shields.io/github/languages/top/Dankwa-Wadie/RGBMoCap-macOS-Linux)](https://github.com/Dankwa-Wadie/RGBMoCap-macOS-Linux) [![last commit](https://img.shields.io/github/last-commit/Dankwa-Wadie/RGBMoCap-macOS-Linux)](https://github.com/Dankwa-Wadie/RGBMoCap-macOS-Linux/commits)
 
 👉 [View repo](https://github.com/Dankwa-Wadie/RGBMoCap-macOS-Linux)
-</details>
-
-<details>
-<summary>🚀 <b>Last Signal — 🥉 3rd in Accra, NASA Space Apps 2026</b></summary>
-
-Roblox educational exploration game built for **NASA Space Apps Challenge 2026**. 🥉 3rd place in Accra, now in global judging.
-
-[![stars](https://img.shields.io/github/stars/Dankwa-Wadie/last-signal-space-apps-2026?style=flat)](https://github.com/Dankwa-Wadie/last-signal-space-apps-2026) [![language](https://img.shields.io/github/languages/top/Dankwa-Wadie/last-signal-space-apps-2026)](https://github.com/Dankwa-Wadie/last-signal-space-apps-2026) [![last commit](https://img.shields.io/github/last-commit/Dankwa-Wadie/last-signal-space-apps-2026)](https://github.com/Dankwa-Wadie/last-signal-space-apps-2026/commits)
-
-👉 [View repo](https://github.com/Dankwa-Wadie/last-signal-space-apps-2026)
 </details>
 
 <details>
