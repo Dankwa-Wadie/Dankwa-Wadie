@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/beach-header-v6.gif" width="100%" alt="Aerial ASCII beach: a crowd of kids carry sand blocks in from off-screen to build DANKWA, a kid writes Too Sexy with a stick, they wave goodbye, then a wave washes it all away"></p>
+<p align="center"><img src="assets/beach-header-v7.gif" width="100%" alt="Aerial ASCII beach: a crowd of kids carry sand blocks in from off-screen to build DANKWA, a kid writes Too Sexy with a stick, they wave goodbye, then a wave washes it all away"></p>
 
 # Hi, I'm Dankwa
 
