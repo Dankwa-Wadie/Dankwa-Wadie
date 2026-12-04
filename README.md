@@ -6,11 +6,7 @@ I build across the stack — mobile apps, games, simulation, computer vision and
 
 ## Last Signal — NASA Space Apps Challenge 2026
 
-<p align="center">
- <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/last-signal-space-apps-2026/main/game/videos/moon-artifact-scan.gif" width="32%" alt="Scanning an artifact on the Moon"></a>
- <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/last-signal-space-apps-2026/main/game/videos/mars-transit.gif" width="32%" alt="Transit to Mars"></a>
- <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/last-signal-space-apps-2026/main/game/videos/mars-opportunity.gif" width="32%" alt="Finding Opportunity on Mars"></a>
-</p>
+<p align="center"><a href="https://dankwa-wadie.github.io/last-signal-space-apps-2026/"><img src="assets/last-signal-banner.gif" width="100%" alt="Last Signal: footage from the web game, Apollo 11 Eagle on the Moon and Opportunity on Mars"></a></p>
 
 <p align="center">
  <img src="https://img.shields.io/badge/3rd_Place-Accra-cd7f32?style=for-the-badge">
@@ -28,19 +24,32 @@ I build across the stack — mobile apps, games, simulation, computer vision and
 
 <p align="center"><i>We placed 3rd in Accra and we're now up for global judging — a helps us get seen!</i></p>
 
-## Featured projects
+## rflysim-mac-linux
+
+<p align="center"><a href="https://github.com/Dankwa-Wadie/rflysim-mac-linux"><img src="https://raw.githubusercontent.com/Dankwa-Wadie/rflysim-mac-linux/main/docs/media/rflygame_fpv_city.gif" width="100%" alt="FPV drone flying through a city in RflySim on macOS"></a></p>
+
+RflySim's drone simulation tools (CopterSim, RflySim3D, SITL/HITL, Python SDK) rebuilt in **Rust** for macOS and Linux, plus an FPV drone game. Works with PX4 and QGroundControl, no MATLAB needed.
+
+<p align="center">
+  <a href="https://github.com/Dankwa-Wadie/rflysim-mac-linux"><img src="https://img.shields.io/github/stars/Dankwa-Wadie/rflysim-mac-linux?style=for-the-badge&label=Star%20it&logo=github&color=yellow"></a>
+  <img src="https://img.shields.io/badge/Rust-macOS%20%7C%20Linux-b7410e?style=for-the-badge&logo=rust&logoColor=white">
+  <img src="https://img.shields.io/badge/PX4-QGroundControl-0b3d91?style=for-the-badge">
+</p>
+
+## iPhone Mirror
+
+<p align="center"><a href="https://github.com/Dankwa-Wadie/iphone-mirror"><img src="assets/iphone-mirror.gif" width="100%" alt="iPhone Mirror demo: plug in, swap Apple bezels, rotate to landscape"></a></p>
+
+Your iPhone, live on your Mac over a USB cable, inside Apple's real iPhone 17 Pro frame. 60fps from the same feed QuickTime uses, landscape support and phone audio. Made for recording app demos.
+
+<p align="center">
+  <a href="https://github.com/Dankwa-Wadie/iphone-mirror"><img src="https://img.shields.io/github/stars/Dankwa-Wadie/iphone-mirror?style=for-the-badge&label=Star%20it&logo=github&color=yellow"></a>
+  <img src="https://img.shields.io/badge/Swift-macOS%2014%2B-F05138?style=for-the-badge&logo=swift&logoColor=white">
+</p>
+
+## More projects
 
 _Click a project to expand it._
-
-<details>
-<summary><b>rflysim-mac-linux</b></summary>
-
-RflySim drone sim tools (CopterSim, RflySim3D, SITL/HITL, Python SDK) rebuilt in **Rust** for macOS & Linux, plus an FPV drone game. Works with PX4 + QGroundControl, no MATLAB.
-
-[![stars](https://img.shields.io/github/stars/Dankwa-Wadie/rflysim-mac-linux?style=flat)](https://github.com/Dankwa-Wadie/rflysim-mac-linux) [![language](https://img.shields.io/github/languages/top/Dankwa-Wadie/rflysim-mac-linux)](https://github.com/Dankwa-Wadie/rflysim-mac-linux) [![last commit](https://img.shields.io/github/last-commit/Dankwa-Wadie/rflysim-mac-linux)](https://github.com/Dankwa-Wadie/rflysim-mac-linux/commits)
-
- [View repo](https://github.com/Dankwa-Wadie/rflysim-mac-linux)
-</details>
 
 <details>
 <summary><b>RGBMoCap-macOS-Linux</b></summary>
@@ -70,16 +79,6 @@ Always-on automated short-form video creation and publishing studio.
 [![stars](https://img.shields.io/github/stars/Dankwa-Wadie/KenauShorts?style=flat)](https://github.com/Dankwa-Wadie/KenauShorts) [![language](https://img.shields.io/github/languages/top/Dankwa-Wadie/KenauShorts)](https://github.com/Dankwa-Wadie/KenauShorts) [![last commit](https://img.shields.io/github/last-commit/Dankwa-Wadie/KenauShorts)](https://github.com/Dankwa-Wadie/KenauShorts/commits)
 
  [View repo](https://github.com/Dankwa-Wadie/KenauShorts)
-</details>
-
-<details>
-<summary><b>iphone-mirror</b></summary>
-
-60fps wired iPhone screen mirror for macOS inside an iPhone 17 Pro frame — for recording app demos.
-
-[![stars](https://img.shields.io/github/stars/Dankwa-Wadie/iphone-mirror?style=flat)](https://github.com/Dankwa-Wadie/iphone-mirror) [![language](https://img.shields.io/github/languages/top/Dankwa-Wadie/iphone-mirror)](https://github.com/Dankwa-Wadie/iphone-mirror) [![last commit](https://img.shields.io/github/last-commit/Dankwa-Wadie/iphone-mirror)](https://github.com/Dankwa-Wadie/iphone-mirror/commits)
-
- [View repo](https://github.com/Dankwa-Wadie/iphone-mirror)
 </details>
 
 <details>
