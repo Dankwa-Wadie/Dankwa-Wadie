@@ -4,7 +4,34 @@
 
 I build across the stack — mobile apps, games, simulation, computer vision and automation tools. I like taking things that only run on one platform and making them run everywhere, and turning ideas into working prototypes fast (hackathons welcome).
 
+**AI tools:** Claude Code · MCP · Gemini API / ADK · fal.ai
+
 **Languages & tools:** Python · Kotlin · Dart/Flutter · Swift · Rust · TypeScript/JavaScript · Go · C/C++ · Luau (Roblox) · Blender
+
+## AI-native builder
+
+I work with AI in the loop every day. Coding agents, MCP servers and generative models are a core part of how I design, build and ship, not an add-on.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-Agentic_coding-D97757?style=for-the-badge&logo=claude&logoColor=white">
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white">
+  <img src="https://img.shields.io/badge/Gemini_API-Google_ADK-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/fal.ai-Generative_media-6C2BD9?style=for-the-badge">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Blender-via_MCP-E87D0D?style=for-the-badge&logo=blender&logoColor=white">
+  <img src="https://img.shields.io/badge/Roblox_Studio-via_MCP-00A2FF?style=for-the-badge&logo=roblox&logoColor=white">
+  <img src="https://img.shields.io/badge/Figma-via_MCP-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
+  <img src="https://img.shields.io/badge/Onshape-via_MCP-0A6ED1?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Logic_Pro-via_MCP-333333?style=for-the-badge&logo=apple&logoColor=white">
+  <img src="https://img.shields.io/badge/KiCad-via_MCP-314CB0?style=for-the-badge&logo=kicad&logoColor=white">
+</p>
+
+- **Agentic development:** I drive Claude Code as a daily engineering partner, from scaffolding and refactors to code review, debugging and release.
+- **AI connected to real tools:** I wire agents into professional software through MCP (Blender, Roblox Studio, Figma, Onshape, Logic Pro, KiCad), so they can model, build scenes, design UI, do CAD and produce music directly. See `Blender_MCP`.
+- **Generative media pipelines:** I generate images, video, 3D and audio with fal.ai and Gemini, and automate the whole chain. [KenauShorts](https://github.com/Dankwa-Wadie/KenauShorts) is an always-on, automated short-form video studio, and Last Signal's trailer came out of a scripted render pipeline.
+- **AI agents and apps:** I build on the Gemini API and Google's Agent Development Kit (ADK).
+- **This profile:** the beach animation, the gameplay GIFs and the banners on this page were made with AI agents driving browsers, game engines and ffmpeg.
 
 ## Last Signal — NASA Space Apps Challenge 2026
 
