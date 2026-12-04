@@ -1,16 +1,16 @@
-<p align="center"><img src="assets/beach-header-v7.gif" width="100%" alt="Aerial ASCII beach: a crowd of kids carry sand blocks in from off-screen to build DANKWA, a kid writes Too Sexy with a stick, they wave goodbye, then a wave washes it all away"></p>
+<p align="center"><img src="assets/beach-header-v8.gif" width="100%" alt="Aerial ASCII beach: a crowd of kids carry sand blocks in from off-screen to build DANKWA, CREATIVE DIRECTOR, a kid writes Too Sexy with a stick, they wave goodbye, then a wave washes it all away"></p>
 
-# Hi, I'm Dankwa
+# Hi, I'm Dankwa, creative director
 
-I build across the stack — mobile apps, games, simulation, computer vision and automation tools. I like taking things that only run on one platform and making them run everywhere, and turning ideas into working prototypes fast (hackathons welcome).
+I'm a creative director who builds agentically. I set the vision, the story and the look, and I direct AI agents to make it real: games, simulators, apps, video and 3D. Most of what you see on this profile was built by agents working under my direction, from concept to shipped product (hackathons welcome).
 
 **AI tools:** Claude Code · MCP · Gemini API / ADK · fal.ai
 
-**Languages & tools:** Python · Kotlin · Dart/Flutter · Swift · Rust · TypeScript/JavaScript · Go · C/C++ · Luau (Roblox) · Blender
+**Languages my agents and I ship in:** Python · Kotlin · Dart/Flutter · Swift · Rust · TypeScript/JavaScript · Go · C/C++ · Luau (Roblox) · Blender
 
-## AI-native builder
+## How I work: agentic creative direction
 
-I work with AI in the loop every day. Coding agents, MCP servers and generative models are a core part of how I design, build and ship, not an add-on.
+I don't hand-code most of my work. I direct it. I brief AI agents the way a creative director briefs a studio, review what they make, and push until it's right. Coding agents, MCP servers and generative models are my production team.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-Agentic_coding-D97757?style=for-the-badge&logo=claude&logoColor=white">
@@ -27,11 +27,11 @@ I work with AI in the loop every day. Coding agents, MCP servers and generative 
   <img src="https://img.shields.io/badge/KiCad-via_MCP-314CB0?style=for-the-badge&logo=kicad&logoColor=white">
 </p>
 
-- **Agentic development:** I drive Claude Code as a daily engineering partner, from scaffolding and refactors to code review, debugging and release.
-- **AI connected to real tools:** I wire agents into professional software through MCP (Blender, Roblox Studio, Figma, Onshape, Logic Pro, KiCad), so they can model, build scenes, design UI, do CAD and produce music directly. See `Blender_MCP`.
-- **Generative media pipelines:** I generate images, video, 3D and audio with fal.ai and Gemini, and automate the whole chain. [KenauShorts](https://github.com/Dankwa-Wadie/KenauShorts) is an always-on, automated short-form video studio, and Last Signal's trailer came out of a scripted render pipeline.
+- **Agents as my studio:** I direct Claude Code agents through whole projects: planning, building, debugging, deploying and polishing until it matches the vision.
+- **Agents inside creative software:** I connect agents to professional tools through MCP (Blender, Roblox Studio, Figma, Onshape, Logic Pro, KiCad), so they can model, build scenes, design UI, do CAD and produce music directly. See `Blender_MCP`.
+- **Generative media pipelines:** I direct image, video, 3D and audio generation with fal.ai and Gemini, and automate the whole chain. [KenauShorts](https://github.com/Dankwa-Wadie/KenauShorts) is an always-on, automated short-form video studio, and Last Signal's trailer came out of a scripted render pipeline.
 - **AI agents and apps:** I build on the Gemini API and Google's Agent Development Kit (ADK).
-- **This profile:** the beach animation, the gameplay GIFs and the banners on this page were made with AI agents driving browsers, game engines and ffmpeg.
+- **This profile:** I art-directed the beach animation, the gameplay GIFs and the banners on this page, and AI agents built them by driving browsers, game engines and ffmpeg.
 
 ## Last Signal — NASA Space Apps Challenge 2026
 
