@@ -10,7 +10,6 @@ I build across the stack — mobile apps, games, simulation, computer vision and
 |---|---|
 | [rflysim-mac-linux](https://github.com/Dankwa-Wadie/rflysim-mac-linux) | RflySim drone sim tools (CopterSim, RflySim3D, SITL/HITL, Python SDK) rebuilt in **Rust** for macOS & Linux, plus an FPV drone game. Works with PX4 + QGroundControl, no MATLAB. |
 | [RGBMoCap-macOS-Linux](https://github.com/Dankwa-Wadie/RGBMoCap-macOS-Linux) | Video → editable 3D human animation on Apple Silicon & Linux, with Blender export and live streaming. |
-| [Campus Mesh](https://github.com/Dankwa-Wadie/campus-mesh) | Kotlin app for mapping and connecting my campus (GCTU), with a [community site](https://github.com/Dankwa-Wadie/campus-mesh-community) for contributor scans. |
 | [Last Signal](https://github.com/Dankwa-Wadie/last-signal-space-apps-2026) | Roblox educational exploration game built for **NASA Space Apps Challenge 2026**. 🥉 3rd place in Accra, now in global judging. |
 | [NoobPainterSimulation](https://github.com/Dankwa-Wadie/NoobPainterSimulation) | Paint simulation that paints, draws and carves pictures stroke by stroke into short videos. |
 | [KenauShorts](https://github.com/Dankwa-Wadie/KenauShorts) | Always-on automated short-form video creation and publishing studio. |
