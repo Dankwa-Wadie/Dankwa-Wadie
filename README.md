@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, DANKWA in ANSI block letters"></p>
+
 # Hi, I'm Dankwa
 
 I build across the stack — mobile apps, games, simulation, computer vision and automation tools. I like taking things that only run on one platform and making them run everywhere, and turning ideas into working prototypes fast (hackathons welcome).
@@ -117,6 +119,10 @@ Community app.
 
 ## Also tinkering with
 `motion_track` (C) · `3d_hallway` · `ansi_game` · Flutter apps · data-science challenges · Blender automation
+
+```
+░▒▓█  end of transmission  █▓▒░
+```
 
 ## Reach me
 Open an issue on any repo, or find me here on GitHub: [@Dankwa-Wadie](https://github.com/Dankwa-Wadie)
