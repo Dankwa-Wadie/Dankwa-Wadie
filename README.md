@@ -47,6 +47,20 @@ Your iPhone, live on your Mac over a USB cable, inside Apple's real iPhone 17 Pr
   <img src="https://img.shields.io/badge/Swift-macOS%2014%2B-F05138?style=for-the-badge&logo=swift&logoColor=white">
 </p>
 
+## Curse of Stillness
+
+<p align="center"><a href="https://dankwa-wadie.github.io/curse-of-stillness/"><img src="assets/curse-of-stillness.gif" width="100%" alt="Curse of Stillness gameplay: walking to the castle gate, throwing a boomerang, grappling onto the wall"></a></p>
+
+**You are immortal. Except for the snail. If it touches you, you die.**
+
+A first-person browser game with a WebGL2 ray-marched castle world: walk under the gate's arch, throw a boomerang, grapple up the walls, and outrun the snail. It started as a single 49 KB HTML file with an ASCII renderer, and that ASCII look is still one key press away.
+
+<p align="center">
+  <a href="https://dankwa-wadie.github.io/curse-of-stillness/"><img src="https://img.shields.io/badge/Play_in_browser-No_install-2ea44f?style=for-the-badge"></a>
+  <a href="https://github.com/Dankwa-Wadie/curse-of-stillness"><img src="https://img.shields.io/github/stars/Dankwa-Wadie/curse-of-stillness?style=for-the-badge&label=Star%20it&logo=github&color=yellow"></a>
+  <img src="https://img.shields.io/badge/WebGL2-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+</p>
+
 ## More projects
 
 _Click a project to expand it._
