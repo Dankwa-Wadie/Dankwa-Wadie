@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/beach-header-v11.gif" width="100%" alt="Aerial ASCII beach: kids carry sand blocks in to build DANKWA, a kid carves Too Sexy with a stick, then a wave washes it all away and leaves sparkling seashells spelling CREATIVE DIRECTOR"></p>
+<p align="center"><img src="assets/beach-header-v12.gif" width="100%" alt="Aerial ASCII beach: kids carry sand blocks in to build DANKWA, a kid carves Too Sexy with a stick, then a wave washes it all away and leaves sparkling scallop shells spelling CREATIVE DIRECTOR"></p>
 
 # Hi, I'm Dankwa, creative director
 
