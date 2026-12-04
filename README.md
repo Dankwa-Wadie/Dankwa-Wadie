@@ -22,4 +22,4 @@ I build across the stack — mobile apps, games, simulation, computer vision and
 ## 📫 Reach me
 Open an issue on any repo, or find me here on GitHub: [@Dankwa-Wadie](https://github.com/Dankwa-Wadie)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Dankwa-Wadie&show_icons=true&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com/?user=Dankwa-Wadie&hide_border=true)
