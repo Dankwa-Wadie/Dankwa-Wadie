@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, DANKWA in ANSI block letters"></p>
+<p align="center"><img src="assets/beach-header.gif" width="100%" alt="Aerial ASCII beach: kids build DANKWA out of sand blocks, a kid writes Too S3xy with a stick, then a wave washes it all away"></p>
 
 # Hi, I'm Dankwa
 
