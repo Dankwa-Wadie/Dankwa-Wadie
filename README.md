@@ -28,7 +28,7 @@ I don't hand-code most of my work. I direct it. I brief AI agents the way a crea
 </p>
 
 - **Agents as my studio:** I direct Claude Code agents through whole projects: planning, building, debugging, deploying and polishing until it matches the vision.
-- **Agents inside creative software:** I connect agents to professional tools through MCP (Blender, Roblox Studio, Figma, Onshape, Logic Pro, KiCad), so they can model, build scenes, design UI, do CAD and produce music directly. See `Blender_MCP`.
+- **Agents inside creative software:** I connect agents to professional tools through MCP (Blender, Roblox Studio, Figma, Onshape, Logic Pro, KiCad), so they can model, build scenes, design UI, do CAD and produce music directly.
 - **Generative media pipelines:** I direct image, video, 3D and audio generation with fal.ai and Gemini, and automate the whole chain. [KenauShorts](https://github.com/Dankwa-Wadie/KenauShorts) is an always-on, automated short-form video studio, and Last Signal's trailer came out of a scripted render pipeline.
 - **AI agents and apps:** I build on the Gemini API and Google's Agent Development Kit (ADK).
 - **This profile:** I art-directed the beach animation, the gameplay GIFs and the banners on this page, and AI agents built them by driving browsers, game engines and ffmpeg.
@@ -125,9 +125,11 @@ Always-on automated short-form video creation and publishing studio.
 </details>
 
 <details>
-<summary><b>Civic_Voice_final</b></summary>
+<summary><b>CivicVoice</b>: report and fix city problems in Accra</summary>
 
-Civic-tech app.
+Citizens snap a photo of a pothole, a pile of rubbish, a burst pipe or a power cut. CivicVoice tags it with their GPS position and works out the Accra district offline. The city gets a dashboard to sort, map and resolve every report, and residents can follow progress and talk it through in a community forum. Built in Flutter and Firebase, with an OpenStreetMap view that needs no API key.
+
+<p><img src="https://raw.githubusercontent.com/Dankwa-Wadie/Civic_Voice_final/main/assets/images/screenshot_reporting.png" width="24%"> <img src="https://raw.githubusercontent.com/Dankwa-Wadie/Civic_Voice_final/main/assets/images/screenshot_admin_map.png" width="48%"></p>
 
 [![stars](https://img.shields.io/github/stars/Dankwa-Wadie/Civic_Voice_final?style=flat)](https://github.com/Dankwa-Wadie/Civic_Voice_final) [![language](https://img.shields.io/github/languages/top/Dankwa-Wadie/Civic_Voice_final)](https://github.com/Dankwa-Wadie/Civic_Voice_final) [![last commit](https://img.shields.io/github/last-commit/Dankwa-Wadie/Civic_Voice_final)](https://github.com/Dankwa-Wadie/Civic_Voice_final/commits)
 
@@ -152,6 +154,11 @@ Community app.
 ```
 
 ## Reach me
-Open an issue on any repo, or find me here on GitHub: [@Dankwa-Wadie](https://github.com/Dankwa-Wadie)
+<p>
+  <a href="https://www.linkedin.com/in/nana-dankwa-oduro-wadie-08a450356"><img src="https://img.shields.io/badge/LinkedIn-Nana_Dankwa_Oduro--Wadie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/Dankwa-Wadie"><img src="https://img.shields.io/badge/GitHub-@Dankwa--Wadie-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+
+Or open an issue on any repo.
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dankwa-Wadie&theme=default)
