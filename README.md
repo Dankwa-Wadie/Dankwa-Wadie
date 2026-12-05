@@ -43,7 +43,7 @@ I don't hand-code most of my work. I direct it. I brief AI agents the way a crea
  <img src="https://img.shields.io/badge/Roblox-Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white">
 </p>
 
-<p align="center"><b>An interactive field guide to the spacecraft humanity left behind.</b><br>Explore the Moon, Mars and 433 Eros across 13 destinations, scan 20 real mission artifacts, and learn what they taught us. Built with team <b>Astrolog</b>.</p>
+<p align="center"><b>An interactive field guide to the spacecraft humanity left behind.</b><br>Explore the Moon, Mars and 433 Eros across 13 destinations, scan 20 real mission artifacts, and learn what they taught us. I led team <b>Astrolog</b>, a two-person team.</p>
 
 <p align="center">
  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026"><img src="https://img.shields.io/github/stars/Dankwa-Wadie/last-signal-space-apps-2026?style=for-the-badge&label=Star%20it&logo=github&color=yellow"></a>
