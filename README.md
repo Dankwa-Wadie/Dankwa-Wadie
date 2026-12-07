@@ -6,9 +6,17 @@ Computer engineering student at **GCTU** (Accra, Ghana) · **game designer and c
 
 I design games and interactive work end to end: the mechanics, the story, the look and the feel. Then I build them with modern tools, AI coding agents included, and play-test them until they're right. Off the screen I prototype with microcontrollers, from Wokwi simulation to physical builds. I also make beats in Logic Pro and direct music videos.
 
-**Portfolio:** [directedbydankwa.com](https://directedbydankwa.com/) · **CV:** [download](https://directedbydankwa.com/cv.pdf)
+<p>
+  <a href="https://directedbydankwa.com/"><img src="https://img.shields.io/badge/Portfolio-directedbydankwa.com-111111?style=for-the-badge"></a>
+  <a href="https://directedbydankwa.com/cv.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-B3262D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
+</p>
 
-🌍 [Global Nominee, NASA Space Apps Challenge 2026](https://www.spaceappschallenge.org/2026/awards/global-nominees/) (search "Astrolog") · 🥉 3rd of 22 teams, NASA Space Apps Accra · 📜 [MATLAB Onramp](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=da50f323-40ee-4044-b2f0-e807db4af0fb)
+<p>
+  <a href="https://www.spaceappschallenge.org/2026/awards/global-nominees/"><img src="https://img.shields.io/badge/NASA_Space_Apps_2026-Global_Nominee-0B3D91?style=for-the-badge&logo=nasa&logoColor=white"></a>
+  <img src="https://img.shields.io/badge/NASA_Space_Apps_Accra-3rd_of_22-CD7F32?style=for-the-badge">
+  <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=da50f323-40ee-4044-b2f0-e807db4af0fb"><img src="https://img.shields.io/badge/MATLAB_Onramp-Certified-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"></a>
+</p>
+<sub>To verify the nomination, search "Astrolog" on the nominees page.</sub>
 
 ## What I work with
 
@@ -24,8 +32,11 @@ I design games and interactive work end to end: the mechanics, the story, the lo
 
 - **ESP32-S3 Wi-Fi extender:** schematic and PCB in KiCad (USB-C power, 3.3 V regulator, boot/reset, status LED) in a parametric Fusion 360 enclosure.
 - **ESP32 wireless mouse:** joystick cursor, buttons and a rotary encoder for scroll; C++ firmware with Wi-Fi and BLE HID modes, simulated in Wokwi, with a Python host bridge.
-- **Arduino LEDs & buzzer in sync:** [watch on YouTube](https://youtu.be/molk_ysxvJg)
-- **Car rental system in C:** [watch on YouTube](https://youtu.be/dPopp7dhoVA)
+
+<p>
+  <a href="https://youtu.be/molk_ysxvJg"><img src="https://img.shields.io/badge/Arduino-LEDs_%26_buzzer_in_sync-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://youtu.be/dPopp7dhoVA"><img src="https://img.shields.io/badge/C-Car_rental_system-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+</p>
 
 ## Last Signal — NASA Space Apps Challenge 2026
 
