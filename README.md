@@ -1,37 +1,31 @@
 <p align="center"><img src="assets/beach-header-v17.gif" width="100%" alt="Aerial ASCII beach: kids carry sand blocks in to build DANKWA, a kid carves Too Sexy with a stick, then a wave washes it all away; scallop shells sink into the sand and pop back up, sparkling, to spell CREATIVE DIRECTOR"></p>
 
-# Hi, I'm Dankwa, creative director
+# Hi, I'm Dankwa
 
-I'm a creative director who builds agentically. I set the vision, the story and the look, and I direct AI agents to make it real: games, simulators, apps, video and 3D. Most of what you see on this profile was built by agents working under my direction, from concept to shipped product (hackathons welcome).
+Computer engineering student at **GCTU** (Accra, Ghana) · **game designer and creative director**
 
-**AI tools:** Claude Code · MCP · Gemini API / ADK · fal.ai
+I design games and interactive work end to end: the mechanics, the story, the look and the feel. Then I build them with modern tools, AI coding agents included, and play-test them until they're right. Off the screen I prototype with microcontrollers, from Wokwi simulation to physical builds. I also make beats in Logic Pro and direct music videos.
 
-**Languages my agents and I ship in:** Python · Kotlin · Dart/Flutter · Swift · Rust · TypeScript/JavaScript · Go · C/C++ · Luau (Roblox) · Blender
+**Portfolio:** [directedbydankwa.com](https://directedbydankwa.com/) · **CV:** [download](https://directedbydankwa.com/cv.pdf)
 
-## How I work: agentic creative direction
+🌍 [Global Nominee, NASA Space Apps Challenge 2026](https://www.spaceappschallenge.org/2026/awards/global-nominees/) (search "Astrolog") · 🥉 3rd of 22 teams, NASA Space Apps Accra · 📜 [MATLAB Onramp](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=da50f323-40ee-4044-b2f0-e807db4af0fb)
 
-I don't hand-code most of my work. I direct it. I brief AI agents the way a creative director briefs a studio, review what they make, and push until it's right. Coding agents, MCP servers and generative models are my production team.
+## What I work with
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-Agentic_coding-D97757?style=for-the-badge&logo=claude&logoColor=white">
-  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white">
-  <img src="https://img.shields.io/badge/Gemini_API-Google_ADK-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white">
-  <img src="https://img.shields.io/badge/fal.ai-Generative_media-6C2BD9?style=for-the-badge">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Blender-via_MCP-E87D0D?style=for-the-badge&logo=blender&logoColor=white">
-  <img src="https://img.shields.io/badge/Roblox_Studio-via_MCP-00A2FF?style=for-the-badge&logo=roblox&logoColor=white">
-  <img src="https://img.shields.io/badge/Figma-via_MCP-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-  <img src="https://img.shields.io/badge/Onshape-via_MCP-0A6ED1?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Logic_Pro-via_MCP-333333?style=for-the-badge&logo=apple&logoColor=white">
-  <img src="https://img.shields.io/badge/KiCad-via_MCP-314CB0?style=for-the-badge&logo=kicad&logoColor=white">
-</p>
+**Languages:** Python · Kotlin · Dart/Flutter · Swift · Rust · TypeScript/JavaScript · Go · C/C++ · Luau (Roblox)
 
-- **Agents as my studio:** I direct Claude Code agents through whole projects: planning, building, debugging, deploying and polishing until it matches the vision.
-- **Agents inside creative software:** I connect agents to professional tools through MCP (Blender, Roblox Studio, Figma, Onshape, Logic Pro, KiCad), so they can model, build scenes, design UI, do CAD and produce music directly.
-- **Generative media pipelines:** I direct image, video, 3D and audio generation with fal.ai and Gemini, and automate the whole chain. [KenauShorts](https://github.com/Dankwa-Wadie/KenauShorts) is an always-on, automated short-form video studio, and Last Signal's trailer came out of a scripted render pipeline.
-- **AI agents and apps:** I build on the Gemini API and Google's Agent Development Kit (ADK).
-- **This profile:** I art-directed the beach animation, the gameplay GIFs and the banners on this page, and AI agents built them by driving browsers, game engines and ffmpeg.
+**Hardware & engineering:** ESP32 and Arduino builds · Wokwi · KiCad · Proteus · Onshape · Fusion 360 · OpenPLC · Node-RED · MATLAB
+
+**Creative:** Blender · Logic Pro · Roblox Studio · WebGL · video direction
+
+**AI:** Claude Code · MCP · Gemini API / ADK · fal.ai. I use agents the way a director uses a crew: I set the vision, review every take, and push until it's right.
+
+## Engineering
+
+- **ESP32-S3 Wi-Fi extender:** schematic and PCB in KiCad (USB-C power, 3.3 V regulator, boot/reset, status LED) in a parametric Fusion 360 enclosure.
+- **ESP32 wireless mouse:** joystick cursor, buttons and a rotary encoder for scroll; C++ firmware with Wi-Fi and BLE HID modes, simulated in Wokwi, with a Python host bridge.
+- **Arduino LEDs & buzzer in sync:** [watch on YouTube](https://youtu.be/molk_ysxvJg)
+- **Car rental system in C:** [watch on YouTube](https://youtu.be/dPopp7dhoVA)
 
 ## Last Signal — NASA Space Apps Challenge 2026
 
@@ -39,7 +33,7 @@ I don't hand-code most of my work. I direct it. I brief AI agents the way a crea
 
 <p align="center">
  <img src="https://img.shields.io/badge/3rd_Place-Accra-cd7f32?style=for-the-badge">
- <img src="https://img.shields.io/badge/Global_Judging-In_Progress-0b3d91?style=for-the-badge">
+ <a href="https://www.spaceappschallenge.org/2026/awards/global-nominees/"><img src="https://img.shields.io/badge/Global-Nominee-0b3d91?style=for-the-badge"></a>
  <img src="https://img.shields.io/badge/Roblox-Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white">
 </p>
 
@@ -51,7 +45,7 @@ I don't hand-code most of my work. I direct it. I brief AI agents the way a crea
  <a href="https://github.com/Dankwa-Wadie/last-signal-space-apps-2026#official-trailer--gameplay-videos"><img src="https://img.shields.io/badge/Watch_the_trailer-black?style=for-the-badge"></a>
 </p>
 
-<p align="center"><i>We placed 3rd in Accra and we're now up for global judging — a helps us get seen!</i></p>
+<p align="center"><i>3rd in Accra, then a Global Nominee. A ⭐ helps us get seen!</i></p>
 
 ## rflysim-mac-linux
 
@@ -156,9 +150,9 @@ Community app.
 ## Reach me
 <p>
   <a href="https://www.linkedin.com/in/nana-dankwa-oduro-wadie-08a450356"><img src="https://img.shields.io/badge/LinkedIn-Nana_Dankwa_Oduro--Wadie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/Dankwa-Wadie"><img src="https://img.shields.io/badge/GitHub-@Dankwa--Wadie-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="mailto:dankwawadie@gmail.com"><img src="https://img.shields.io/badge/Email-dankwawadie%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://wa.me/qr/3TJ5EKBFACURO1"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+  <a href="https://directedbydankwa.com/"><img src="https://img.shields.io/badge/Portfolio-directedbydankwa.com-111111?style=for-the-badge"></a>
 </p>
-
-Or open an issue on any repo.
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dankwa-Wadie&theme=default)
