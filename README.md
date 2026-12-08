@@ -167,3 +167,5 @@ Community app.
 </p>
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dankwa-Wadie&theme=default)
+
+<img src="https://dankwa-wadie.goatcounter.com/count?p=/github-profile&t=GitHub%20profile" alt="" width="1" height="1">
